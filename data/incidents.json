@@ -1,5 +1,19 @@
 [
   {
+    "startedAt": "2026-12-01T22:07:34.069Z",
+    "endedAt": null,
+    "worst": "degraded",
+    "checks": 2,
+    "areas": [
+      "front-end"
+    ],
+    "items": [
+      "frontend/bundles"
+    ],
+    "blindSpots": 0,
+    "durationMinutes": null
+  },
+  {
     "startedAt": "2026-11-27T15:38:02.703Z",
     "endedAt": "2026-11-27T17:07:26.555Z",
     "worst": "degraded",
