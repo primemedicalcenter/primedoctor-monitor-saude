@@ -1,5 +1,20 @@
 [
   {
+    "startedAt": "2026-12-02T01:07:36.247Z",
+    "endedAt": null,
+    "worst": "degraded",
+    "checks": 2,
+    "areas": [
+      "front-end"
+    ],
+    "items": [
+      "frontend/dns",
+      "frontend/bundles"
+    ],
+    "blindSpots": 0,
+    "durationMinutes": null
+  },
+  {
     "startedAt": "2026-12-01T22:07:34.069Z",
     "endedAt": "2026-12-02T00:07:32.954Z",
     "worst": "degraded",
