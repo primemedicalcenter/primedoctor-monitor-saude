@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-23T00:07:31.640Z",
-  "durationMs": 10136,
+  "generatedAt": "2026-12-23T01:07:35.760Z",
+  "durationMs": 9081,
   "target": {
     "name": "PrimeDoctor",
     "url": "https://primedoctor.app",
@@ -20,12 +20,12 @@
       {
         "host": "www.githubstatus.com",
         "ok": true,
-        "ms": 134
+        "ms": 135
       },
       {
         "host": "cloudflare-dns.com",
         "ok": true,
-        "ms": 51
+        "ms": 128
       }
     ]
   },
@@ -43,13 +43,13 @@
       "key": "frontend",
       "label": "Hospedagem e front-end",
       "status": "ok",
-      "latencyMs": 295,
+      "latencyMs": 144,
       "items": [
         {
           "key": "dns",
           "label": "Resolução DNS",
           "status": "ok",
-          "latencyMs": 56,
+          "latencyMs": 114,
           "detail": "2 endereço(s) · primedoctor.app",
           "meta": {
             "addresses": [
@@ -62,7 +62,7 @@
           "key": "tls",
           "label": "Certificado TLS",
           "status": "ok",
-          "latencyMs": 24,
+          "latencyMs": 20,
           "detail": "válido · expira em 59 dia(s) · Google Trust Services",
           "meta": {
             "daysLeft": 59,
@@ -75,7 +75,7 @@
           "key": "document",
           "label": "Documento HTML",
           "status": "ok",
-          "latencyMs": 295,
+          "latencyMs": 144,
           "detail": "HTTP 200 · 3.7 kB · Cloudflare",
           "meta": {
             "title": "PrimeDoctor++",
@@ -83,7 +83,7 @@
             "host": {
               "server": "cloudflare",
               "via": null,
-              "cfRay": "a6e3206cbcd38312-MSP",
+              "cfRay": "a6e3786aff09b712-IAD",
               "cacheStatus": null,
               "detected": [
                 "Cloudflare"
@@ -96,14 +96,14 @@
           "key": "bundles",
           "label": "Bundles do build (JS/CSS)",
           "status": "ok",
-          "latencyMs": 440,
+          "latencyMs": 327,
           "detail": "8 bundle(s) OK",
           "meta": {
             "assets": [
               {
                 "url": "/assets/index-C-sTSdFX.js",
                 "status": 200,
-                "ms": 440,
+                "ms": 275,
                 "ok": true,
                 "error": null,
                 "etag": "W/\"f30397c945d276c92ad31adc5be58211\""
@@ -111,7 +111,7 @@
               {
                 "url": "/assets/vendor-react-B4XEBLQC.js",
                 "status": 200,
-                "ms": 237,
+                "ms": 164,
                 "ok": true,
                 "error": null,
                 "etag": "W/\"8ad9e3773fd4850a58b988f02d669301\""
@@ -119,7 +119,7 @@
               {
                 "url": "/assets/vendor-supabase-BnHv9Op-.js",
                 "status": 200,
-                "ms": 236,
+                "ms": 185,
                 "ok": true,
                 "error": null,
                 "etag": "W/\"d8325aa56ffe65777bb745744e682c0a\""
@@ -127,7 +127,7 @@
               {
                 "url": "/assets/vendor-radix-DEt2XncS.js",
                 "status": 200,
-                "ms": 164,
+                "ms": 151,
                 "ok": true,
                 "error": null,
                 "etag": "W/\"f04b39aa6f677e86b2c02a302eac426b\""
@@ -135,7 +135,7 @@
               {
                 "url": "/assets/vendor-icons-BtRYTLnI.js",
                 "status": 200,
-                "ms": 352,
+                "ms": 327,
                 "ok": true,
                 "error": null,
                 "etag": "W/\"76efda244103c59941ad4fae4dc3c8c6\""
@@ -143,7 +143,7 @@
               {
                 "url": "/assets/vendor-date-GGac7u6e.js",
                 "status": 200,
-                "ms": 228,
+                "ms": 130,
                 "ok": true,
                 "error": null,
                 "etag": "W/\"939e98f7581008d884681eacf2a436bf\""
@@ -151,7 +151,7 @@
               {
                 "url": "/assets/index-CInFgDFh.css",
                 "status": 200,
-                "ms": 182,
+                "ms": 183,
                 "ok": true,
                 "error": null,
                 "etag": "W/\"80467d1cf0e66aca187a8cca07a443a3\""
@@ -159,7 +159,7 @@
               {
                 "url": "/__l5e/events.1aaeb38f4bee2c20.js",
                 "status": 200,
-                "ms": 27,
+                "ms": 26,
                 "ok": true,
                 "error": null,
                 "etag": null
@@ -172,28 +172,28 @@
           "key": "static",
           "label": "Arquivos estáticos (manifest, favicon, robots)",
           "status": "ok",
-          "latencyMs": 119,
+          "latencyMs": 127,
           "detail": "3 arquivo(s) OK",
           "meta": {
             "files": [
               {
                 "path": "/manifest.json",
                 "status": 200,
-                "ms": 118,
+                "ms": 131,
                 "ok": true,
                 "error": null
               },
               {
                 "path": "/favicon.png",
                 "status": 200,
-                "ms": 115,
+                "ms": 135,
                 "ok": true,
                 "error": null
               },
               {
                 "path": "/robots.txt",
                 "status": 200,
-                "ms": 124,
+                "ms": 115,
                 "ok": true,
                 "error": null
               }
@@ -204,7 +204,7 @@
           "key": "spa-fallback",
           "label": "Roteamento SPA (link direto)",
           "status": "ok",
-          "latencyMs": 37,
+          "latencyMs": 42,
           "detail": "rotas internas devolvem o app corretamente",
           "meta": {}
         }
@@ -213,7 +213,7 @@
         "host": {
           "server": "cloudflare",
           "via": null,
-          "cfRay": "a6e3206cbcd38312-MSP",
+          "cfRay": "a6e3786aff09b712-IAD",
           "cacheStatus": null,
           "detected": [
             "Cloudflare"
@@ -228,13 +228,13 @@
       "key": "backend",
       "label": "Banco de dados e backend",
       "status": "ok",
-      "latencyMs": 525,
+      "latencyMs": 476,
       "items": [
         {
           "key": "supabase-tls",
           "label": "Certificado TLS do Supabase",
           "status": "ok",
-          "latencyMs": 30,
+          "latencyMs": 28,
           "detail": "válido · expira em 59 dia(s) · Google Trust Services",
           "meta": {
             "daysLeft": 59,
@@ -247,7 +247,7 @@
           "key": "auth",
           "label": "Serviço de autenticação",
           "status": "ok",
-          "latencyMs": 421,
+          "latencyMs": 398,
           "detail": "no ar · v2.200.0",
           "meta": {
             "version": "v2.200.0"
@@ -257,7 +257,7 @@
           "key": "postgrest",
           "label": "API do banco (PostgREST)",
           "status": "ok",
-          "latencyMs": 400,
+          "latencyMs": 353,
           "detail": "no ar",
           "meta": {
             "probeTable": "profiles"
@@ -267,17 +267,17 @@
           "key": "system-health",
           "label": "Healthcheck do PrimeDoctor (banco)",
           "status": "ok",
-          "latencyMs": 525,
-          "detail": "banco respondendo em 453ms",
+          "latencyMs": 476,
+          "detail": "banco respondendo em 438ms",
           "meta": {
-            "dbLatencyMs": 453
+            "dbLatencyMs": 438
           }
         },
         {
           "key": "database",
           "label": "Consultas ao banco (com asserção de RLS)",
           "status": "ok",
-          "latencyMs": 385,
+          "latencyMs": 352,
           "detail": "5 tabela(s) OK",
           "meta": {
             "probes": [
@@ -285,41 +285,41 @@
                 "table": "profiles",
                 "label": "Perfis",
                 "status": "ok",
-                "ms": 168,
+                "ms": 373,
                 "rows": 14,
-                "detail": "14 linha(s) visíveis em 168ms"
+                "detail": "14 linha(s) visíveis em 373ms"
               },
               {
                 "table": "clinic_members",
                 "label": "Membros de clínica",
                 "status": "ok",
-                "ms": 385,
+                "ms": 335,
                 "rows": 21,
-                "detail": "21 linha(s) visíveis em 385ms"
+                "detail": "21 linha(s) visíveis em 335ms"
               },
               {
                 "table": "clinics",
                 "label": "Clínicas",
                 "status": "ok",
-                "ms": 156,
+                "ms": 208,
                 "rows": 1,
-                "detail": "1 linha(s) visíveis em 156ms"
+                "detail": "1 linha(s) visíveis em 208ms"
               },
               {
                 "table": "consultation_types",
                 "label": "Tipos de consulta",
                 "status": "ok",
-                "ms": 416,
+                "ms": 355,
                 "rows": 7,
-                "detail": "7 linha(s) visíveis em 416ms"
+                "detail": "7 linha(s) visíveis em 355ms"
               },
               {
                 "table": "event_statuses",
                 "label": "Status de agenda",
                 "status": "ok",
-                "ms": 399,
+                "ms": 352,
                 "rows": 17,
-                "detail": "17 linha(s) visíveis em 399ms"
+                "detail": "17 linha(s) visíveis em 352ms"
               }
             ]
           }
@@ -328,7 +328,7 @@
           "key": "realtime",
           "label": "Realtime (tempo real)",
           "status": "ok",
-          "latencyMs": 316,
+          "latencyMs": 73,
           "detail": "websocket conectado",
           "meta": {}
         },
@@ -336,7 +336,7 @@
           "key": "storage",
           "label": "Armazenamento de arquivos",
           "status": "ok",
-          "latencyMs": 415,
+          "latencyMs": 139,
           "detail": "serviço respondendo e acessível",
           "meta": {}
         }
@@ -351,14 +351,14 @@
       "key": "edge",
       "label": "Funções de borda (integrações)",
       "status": "ok",
-      "latencyMs": 320,
+      "latencyMs": 192,
       "items": [
         {
           "key": "__canary__",
           "label": "Autoteste da sonda (canário 404)",
           "critical": true,
           "status": "ok",
-          "latencyMs": 95,
+          "latencyMs": 86,
           "detail": "slug inexistente devolveu 404 — a detecção está funcionando",
           "meta": {
             "httpStatus": 404
@@ -369,7 +369,7 @@
           "label": "Healthcheck do backend",
           "critical": true,
           "status": "ok",
-          "latencyMs": 431,
+          "latencyMs": 279,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -385,7 +385,7 @@
           "label": "Gateway WhatsApp",
           "critical": true,
           "status": "ok",
-          "latencyMs": 345,
+          "latencyMs": 206,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -401,7 +401,7 @@
           "label": "Webhook Z-API",
           "critical": true,
           "status": "ok",
-          "latencyMs": 404,
+          "latencyMs": 201,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -417,7 +417,7 @@
           "label": "Webhook Meta WhatsApp",
           "critical": true,
           "status": "ok",
-          "latencyMs": 336,
+          "latencyMs": 276,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -433,7 +433,7 @@
           "label": "Captação de leads",
           "critical": true,
           "status": "ok",
-          "latencyMs": 355,
+          "latencyMs": 174,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -449,7 +449,7 @@
           "label": "Envio de WhatsApp",
           "critical": true,
           "status": "ok",
-          "latencyMs": 311,
+          "latencyMs": 187,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -465,7 +465,7 @@
           "label": "Google Agenda",
           "critical": true,
           "status": "ok",
-          "latencyMs": 300,
+          "latencyMs": 138,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -481,7 +481,7 @@
           "label": "Motor de IA",
           "critical": false,
           "status": "ok",
-          "latencyMs": 301,
+          "latencyMs": 178,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -497,7 +497,7 @@
           "label": "Atendente IA",
           "critical": false,
           "status": "ok",
-          "latencyMs": 302,
+          "latencyMs": 208,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -513,7 +513,7 @@
           "label": "Fila de jobs (Inngest)",
           "critical": false,
           "status": "ok",
-          "latencyMs": 413,
+          "latencyMs": 255,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -529,7 +529,7 @@
           "label": "Fichas de paciente",
           "critical": false,
           "status": "ok",
-          "latencyMs": 309,
+          "latencyMs": 181,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -545,7 +545,7 @@
           "label": "Impressão",
           "critical": false,
           "status": "ok",
-          "latencyMs": 355,
+          "latencyMs": 178,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -561,7 +561,7 @@
           "label": "Formulários embed",
           "critical": false,
           "status": "ok",
-          "latencyMs": 219,
+          "latencyMs": 142,
           "detail": "publicada e roteável · HTTP 200 · pronta (secrets presentes)",
           "meta": {
             "httpStatus": 200,
@@ -583,23 +583,23 @@
       "key": "experience",
       "label": "Experiência de carregamento",
       "status": "ok",
-      "latencyMs": 415,
+      "latencyMs": 689,
       "items": [
         {
           "key": "public.load",
           "label": "Tela de acesso — tempo até o app aparecer",
           "status": "ok",
-          "latencyMs": 415,
-          "detail": "app pronto em 415ms · TTFB 45ms",
+          "latencyMs": 689,
+          "detail": "app pronto em 689ms · TTFB 39ms",
           "meta": {
-            "dnsMs": 4,
-            "tcpMs": 35,
-            "ttfbMs": 45,
+            "dnsMs": 1,
+            "tcpMs": 36,
+            "ttfbMs": 39,
             "downloadMs": 1,
-            "domContentLoadedMs": 370,
-            "transferBytes": 2155,
-            "lcpMs": 740,
-            "fcpMs": 456,
+            "domContentLoadedMs": 630,
+            "transferBytes": 2196,
+            "lcpMs": 812,
+            "fcpMs": 740,
             "cls": 0.003,
             "domNodes": 103
           }
@@ -608,8 +608,8 @@
           "key": "public.lcp",
           "label": "Tela de acesso — primeira tela visível",
           "status": "ok",
-          "latencyMs": 740,
-          "detail": "maior elemento pintado em 740ms · primeiro conteúdo em 456ms",
+          "latencyMs": 812,
+          "detail": "maior elemento pintado em 812ms · primeiro conteúdo em 740ms",
           "meta": {
             "cls": 0.003
           }
@@ -649,8 +649,8 @@
           "key": "authed.components",
           "label": "Login e área interna — componentes montados",
           "status": "ok",
-          "latencyMs": 391,
-          "detail": "login e carregamento da área interna em 0.4s",
+          "latencyMs": 538,
+          "detail": "login e carregamento da área interna em 0.5s",
           "meta": {}
         },
         {
@@ -691,7 +691,7 @@
           "key": "supabase",
           "label": "Supabase",
           "status": "ok",
-          "latencyMs": 264,
+          "latencyMs": 253,
           "detail": "All Systems Operational",
           "meta": {
             "indicator": "none"
@@ -701,7 +701,7 @@
           "key": "lovable",
           "label": "Lovable",
           "status": "ok",
-          "latencyMs": 276,
+          "latencyMs": 194,
           "detail": "All Systems Operational",
           "meta": {
             "indicator": "none"
@@ -710,7 +710,7 @@
         {
           "key": "cloudflare",
           "label": "Cloudflare",
-          "latencyMs": 227,
+          "latencyMs": 96,
           "status": "ok",
           "detail": "nada que afete o PrimeDoctor · 2 incidente(s) em serviços que o PrimeDoctor não usa",
           "meta": {
@@ -728,7 +728,7 @@
           "key": "github",
           "label": "GitHub",
           "status": "ok",
-          "latencyMs": 14,
+          "latencyMs": 10,
           "detail": "All Systems Operational",
           "meta": {
             "indicator": "none"
@@ -741,6 +741,6 @@
   ],
   "runner": {
     "source": "github-actions",
-    "runUrl": "https://github.com/primemedicalcenter/primedoctor-monitor-saude/actions/runs/51204690869"
+    "runUrl": "https://github.com/primemedicalcenter/primedoctor-monitor-saude/actions/runs/51215099741"
   }
 }
