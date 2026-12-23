@@ -718,3 +718,4 @@
 {"t":"2026-12-23T14:07:54.619Z","s":"ok","c":0,"bd":0,"f":"ok","b":"ok","e":"ok","x":"ok","fp":"144377ea","lat":{"doc":416,"db":688,"edge":626,"load":492,"lcp":840,"login":714},"bad":[]}
 {"t":"2026-12-23T15:07:44.279Z","s":"ok","c":0,"bd":0,"f":"ok","b":"ok","e":"ok","x":"ok","fp":"eb9e5c7b","lat":{"doc":254,"db":796,"edge":590,"load":453,"lcp":720,"login":718},"bad":[]}
 {"t":"2026-12-23T15:50:08.692Z","s":"ok","c":0,"bd":0,"f":"ok","b":"ok","e":"ok","x":"ok","fp":"eb9e5c7b","lat":{"doc":75,"db":232,"edge":170,"load":482,"lcp":720,"login":559},"bad":[]}
+{"t":"2026-12-23T16:07:36.119Z","s":"degraded","c":0,"bd":1,"f":"ok","b":"ok","e":"ok","x":"degraded","fp":"eb9e5c7b","lat":{"doc":99,"db":491,"edge":163,"load":2448,"lcp":2572,"login":596},"bad":["experience/public.lcp"]}
