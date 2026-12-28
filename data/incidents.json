@@ -43,19 +43,5 @@
     ],
     "blindSpots": 0,
     "durationMinutes": 89
-  },
-  {
-    "startedAt": "2026-11-25T19:07:55.462Z",
-    "endedAt": "2026-11-25T21:07:27.906Z",
-    "worst": "degraded",
-    "checks": 2,
-    "areas": [
-      "front-end"
-    ],
-    "items": [
-      "frontend/bundles"
-    ],
-    "blindSpots": 0,
-    "durationMinutes": 120
   }
 ]
