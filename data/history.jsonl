@@ -775,3 +775,4 @@
 {"t":"2026-12-30T19:07:32.940Z","s":"ok","c":0,"bd":0,"f":"ok","b":"ok","e":"ok","x":"ok","fp":"e579a6de","lat":{"doc":212,"db":466,"edge":179,"load":1040,"lcp":1140,"login":530},"bad":[]}
 {"t":"2026-12-30T20:07:39.190Z","s":"ok","c":0,"bd":0,"f":"ok","b":"ok","e":"ok","x":"ok","fp":"e579a6de","lat":{"doc":276,"db":807,"edge":206,"load":707,"lcp":1084,"login":758},"bad":[]}
 {"t":"2026-12-30T21:07:46.511Z","s":"ok","c":0,"bd":0,"f":"ok","b":"ok","e":"ok","x":"ok","fp":"e579a6de","lat":{"doc":404,"db":253,"edge":167,"load":451,"lcp":692,"login":483},"bad":[]}
+{"t":"2026-12-30T22:07:39.444Z","s":"degraded","c":0,"bd":1,"f":"ok","b":"degraded","e":"ok","x":"ok","fp":"299e2124","lat":{"doc":263,"db":412,"edge":179,"load":455,"lcp":668,"login":532},"bad":["backend/storage"]}
